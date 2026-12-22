@@ -6,7 +6,7 @@
  * run `npm run generate` (or wait for the daily Action) to rebuild the SVGs.
  */
 
-export const LOGIN = 'juanmariarodriguez2-png';
+export const LOGIN = 'juanrde';
 
 /** Rendered as `juan@github ~ $ <command>` at the top of every window. */
 export const PROMPT = { user: 'juan', host: 'github', path: '~' };
