@@ -38,7 +38,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/projects-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-    <img alt="juan@github ~ $ ls ~/projects: Is It Worth What They Score? (Do NBA teams pay proportionally for points? 15 seasons, 1,600+ players; Tableau) · Boeing (BA) Return Analysis (Monthly returns 2000–2026: volatility, fat tails, regression vs. S&amp;P 500; R, Excel) · Microeconomics Question Bank (Exam-practice web app used by 64 students; Supabase, PostgreSQL) · Ballon d'Or 2026 Model (Data model to predict the winner; Python) · Neural Networks in E-commerce (Recommendation, fraud detection and demand forecasting use cases; Teachable Machine)" src="assets/projects-light.svg">
+    <img alt="juan@github ~ $ ls ~/projects: Veredicto (LaLiga forecasts sealed before kick-off, with a backtest on 12,457 matches; Python) · Brainplug (Open-source memory for AI assistants; Python, JavaScript) · Hospital Operations Analysis (2,700 simulated stays: length of stay, cost, payer margin; R) · Microeconomics Question Bank (Exam-practice web app for a class of 64 students; Supabase, PostgreSQL) · Boeing (BA) Return Analysis (Monthly returns 2000–2026: fat tails, S&amp;P 500 correlation; R, Excel) · Is It Worth What They Score? (Do NBA teams pay proportionally for points? 15 seasons; Tableau) · Ballon d'Or 2026 Model (Weighted index of the 30 nominees; its top pick won; R)" src="assets/projects-light.svg">
   </picture>
 </p>
 
@@ -65,12 +65,14 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contact-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/contact-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
-    <img alt="juan@github ~ $ cat contact.txt: linkedin.com/in/juan-rodriguez-cunef · paypeek.es · juanmaria.rodriguezestrada@gmail.com. Open to summer internships in economics, markets and data." src="assets/contact-light.svg">
+    <img alt="juan@github ~ $ cat contact.txt: linkedin.com/in/juan-rodriguez-cunef · paypeek.es · juanmaria.rodriguezestrada@gmail.com. Open to summer 2027 internships in economics, markets and data." src="assets/contact-light.svg">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juan-rodriguez-cunef"><code>linkedin</code></a> ·
   <a href="https://paypeek.es"><code>paypeek.es</code></a> ·
+  <a href="https://brainplug.app"><code>brainplug.app</code></a> ·
+  <a href="https://juanrde.github.io/veredicto/"><code>veredicto</code></a> ·
   <a href="mailto:juanmaria.rodriguezestrada@gmail.com"><code>email</code></a>
 </p>

@@ -30,29 +30,39 @@ export const building = {
 
 export const projects = [
   {
-    name: 'Is It Worth What They Score?',
-    what: 'Do NBA teams pay proportionally for points? 15 seasons, 1,600+ players',
-    tools: 'Tableau',
-  },
-  {
-    name: 'Boeing (BA) Return Analysis',
-    what: 'Monthly returns 2000–2026: volatility, fat tails, regression vs. S&P 500',
-    tools: 'R, Excel',
-  },
-  {
-    name: 'Microeconomics Question Bank',
-    what: 'Exam-practice web app used by 64 students',
-    tools: 'Supabase, PostgreSQL',
-  },
-  {
-    name: "Ballon d'Or 2026 Model",
-    what: 'Data model to predict the winner',
+    name: 'Veredicto',
+    what: 'LaLiga forecasts sealed before kick-off; backtest on 12,457 matches',
     tools: 'Python',
   },
   {
-    name: 'Neural Networks in E-commerce',
-    what: 'Recommendation, fraud detection and demand forecasting use cases',
-    tools: 'Teachable Machine',
+    name: 'Brainplug',
+    what: 'Open-source memory for AI assistants (brainplug.app)',
+    tools: 'Python, JavaScript',
+  },
+  {
+    name: 'Hospital Operations Analysis',
+    what: '2,700 simulated stays: length of stay, cost, payer margin',
+    tools: 'R',
+  },
+  {
+    name: 'Microeconomics Question Bank',
+    what: 'Exam-practice web app for a class of 64 students',
+    tools: 'Supabase, PostgreSQL',
+  },
+  {
+    name: 'Boeing (BA) Return Analysis',
+    what: 'Monthly returns 2000–2026: fat tails, S&P 500 correlation',
+    tools: 'R, Excel',
+  },
+  {
+    name: 'Is It Worth What They Score?',
+    what: 'Do NBA teams pay proportionally for points? 15 seasons',
+    tools: 'Tableau',
+  },
+  {
+    name: "Ballon d'Or 2026 Model",
+    what: 'Weighted index of the 30 nominees; its top pick won',
+    tools: 'R',
   },
 ];
 
@@ -77,7 +87,7 @@ export const contact = [
   { key: 'linkedin', value: 'linkedin.com/in/juan-rodriguez-cunef', href: 'https://www.linkedin.com/in/juan-rodriguez-cunef' },
   { key: 'web', value: 'paypeek.es', href: 'https://paypeek.es' },
   { key: 'email', value: 'juanmaria.rodriguezestrada@gmail.com', href: 'mailto:juanmaria.rodriguezestrada@gmail.com' },
-  { key: 'status', value: 'Open to summer internships in economics, markets and data.' },
+  { key: 'status', value: 'Open to summer 2027 internships in economics, markets and data.' },
 ];
 
 /** Languages to leave out of the neofetch language breakdown (e.g. 'HTML'). */
