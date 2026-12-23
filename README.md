@@ -38,7 +38,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/projects-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-    <img alt="juan@github ~ $ ls ~/projects: Veredicto (LaLiga forecasts sealed before kick-off, with a backtest on 12,457 matches; Python) · Brainplug (Open-source memory for AI assistants; Python, JavaScript) · Hospital Operations Analysis (2,700 simulated stays: length of stay, cost, payer margin; R) · Microeconomics Question Bank (Exam-practice web app for a class of 64 students; Supabase, PostgreSQL) · Boeing (BA) Return Analysis (Monthly returns 2000–2026: fat tails, S&amp;P 500 correlation; R, Excel) · Is It Worth What They Score? (Do NBA teams pay proportionally for points? 15 seasons; Tableau) · Ballon d'Or 2026 Model (Weighted index of the 30 nominees; its top pick won; R)" src="assets/projects-light.svg">
+    <img alt="juan@github ~ $ ls ~/projects: Veredicto (LaLiga forecasts sealed before kick-off, with a backtest on 12,457 matches; Python) · Brainplug (Open-source memory for AI assistants; Python, JavaScript) · Hospital Operations Analysis (2,700 simulated stays: length of stay, cost, payer margin; R) · Microeconomics Question Bank (Exam-practice web app for a class of 64 students; Supabase, PostgreSQL) · Boeing (BA) Return Analysis (Monthly returns 2000–2026: fat tails, S&amp;P 500 correlation; R, Excel) · Is It Worth What They Score? (Do NBA teams pay proportionally for points? 16 seasons; Tableau) · Ballon d'Or 2026 Model (Weighted index of the 30 nominees; its top pick won; R)" src="assets/projects-light.svg">
   </picture>
 </p>
 

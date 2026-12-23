@@ -56,7 +56,7 @@ export const projects = [
   },
   {
     name: 'Is It Worth What They Score?',
-    what: 'Do NBA teams pay proportionally for points? 15 seasons',
+    what: 'Do NBA teams pay proportionally for points? 16 seasons',
     tools: 'Tableau',
   },
   {
