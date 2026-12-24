@@ -15,18 +15,24 @@ export const intro = {
   greeting: "Hi, I'm Juan 👋",
   role: 'Economics + Data Science student at CUNEF Universidad (Madrid)',
   founder: 'PayPeek',
+  creator: 'Brainplug',
   pitch:
     'I work where economic reasoning meets data: understanding the question first, ' +
     'then building the analysis (or the tool) behind it myself.',
 };
 
-export const building = {
-  name: 'PayPeek',
-  url: 'paypeek.es',
-  summary: 'An open, anonymous database of internships in Spain.',
-  lead: 'It shows what interns actually get:',
-  points: ['pay', 'job offers afterwards', 'real work vs. filler', 'what they learn'],
-};
+export const building = [
+  {
+    name: 'PayPeek',
+    url: 'paypeek.es',
+    summary: 'An open, anonymous database of internships in Spain: pay, job offers afterwards, real work vs. filler and what interns learn.',
+  },
+  {
+    name: 'Brainplug',
+    url: 'brainplug.app',
+    summary: 'An open-source second brain: it turns your chats, notes and files into a 3D map you can explore and a memory your AI assistants can use. Windows, Mac and Linux.',
+  },
+];
 
 export const projects = [
   {
@@ -36,7 +42,7 @@ export const projects = [
   },
   {
     name: 'Brainplug',
-    what: 'Open-source memory for AI assistants (brainplug.app)',
+    what: 'Open-source second brain for you and your AI assistants',
     tools: 'Python, JavaScript',
   },
   {
@@ -64,6 +70,11 @@ export const projects = [
     what: 'Weighted index of the 30 nominees; its top pick won',
     tools: 'R',
   },
+  {
+    name: '3D-Printed Prosthetic Hand',
+    what: 'e-NABLE Raptor Reloaded: first test prototype assembled',
+    tools: '3D printing',
+  },
 ];
 
 /** Brand colours match the shields.io badges of the original README. */
@@ -71,6 +82,7 @@ export const stack = [
   { name: 'Python', color: '#3776AB' },
   { name: 'R', color: '#276DC3' },
   { name: 'SQL', color: '#4479A1' },
+  { name: 'JavaScript', color: '#F1E05A' },
   { name: 'Tableau', color: '#E97627' },
   { name: 'Excel', color: '#217346' },
   { name: 'Supabase', color: '#3FCF8E' },
@@ -86,6 +98,7 @@ export const beforeUniversity = [
 export const contact = [
   { key: 'linkedin', value: 'linkedin.com/in/juan-rodriguez-cunef', href: 'https://www.linkedin.com/in/juan-rodriguez-cunef' },
   { key: 'web', value: 'paypeek.es', href: 'https://paypeek.es' },
+  { key: 'code', value: 'brainplug.app', href: 'https://brainplug.app' },
   { key: 'email', value: 'juanmaria.rodriguezestrada@gmail.com', href: 'mailto:juanmaria.rodriguezestrada@gmail.com' },
   { key: 'status', value: 'Open to summer 2027 internships in economics, markets and data.' },
 ];

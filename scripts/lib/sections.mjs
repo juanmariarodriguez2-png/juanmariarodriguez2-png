@@ -123,7 +123,7 @@ function introScreen(L, w) {
     [['t bo', C.intro.greeting]],
     null,
     ...wrapSegs([['t', C.intro.role]], s.cols),
-    [['m', 'Founder of '], ['a bo', C.intro.founder]],
+    ...wrapSegs([['m', 'Founder of '], ['a bo', C.intro.founder], ['m', ' · Creator of '], ['a bo', C.intro.creator]], s.cols),
     null,
     ...wrapSegs([['m', C.intro.pitch]], s.cols),
   ];
@@ -200,7 +200,7 @@ export function whoami(L, t, d) {
   const right = statsScreen(L, w, t, d);
   const hl = windowHeight(left);
   const hr = windowHeight(right);
-  const label = [C.intro.greeting, `${C.intro.role} · Founder of ${C.intro.founder}.`, C.intro.pitch].join(' ');
+  const label = [C.intro.greeting, `${C.intro.role} · Founder of ${C.intro.founder} · Creator of ${C.intro.creator}.`, C.intro.pitch].join(' ');
 
   let body;
   let height;
@@ -226,16 +226,16 @@ export function building(L, t) {
   const b = C.building;
   return single(L, t, {
     title: 'building.txt — zsh',
-    label: `Currently building ${b.name} (${b.url}): ${b.summary} ${b.lead} ${b.points.join(', ')}.`,
+    label: `Currently building ${b.map((x) => `${x.name} (${x.url}): ${x.summary}`).join(' ')}`,
     build(s) {
       s.line(prompt('cat building.txt'));
       s.gap(0.4);
       s.line([['m', '# currently building']]);
-      s.line([['a bo', b.name], ['m', ' → '], ['b', b.url]]);
-      s.gap(0.3);
-      s.para(b.summary);
-      s.para(b.lead);
-      for (const p of b.points) s.para([['t', p]], { indent: 4, lead: [['a', '▸', 2]] });
+      b.forEach((x, i) => {
+        if (i) s.gap(0.6);
+        s.line([['a bo', x.name], ['m', ' → '], ['b', x.url]]);
+        s.para(x.summary);
+      });
     },
   });
 }

@@ -18,19 +18,17 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/whoami-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/whoami-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg">
-    <img alt="juan@github ~ $ whoami: Hi, I'm Juan. Economics + Data Science student at CUNEF Universidad (Madrid) · Founder of PayPeek. I work where economic reasoning meets data: understanding the question first, then building the analysis (or the tool) behind it myself. Plus live GitHub stats: repos, commits this year, top languages and current streak." src="assets/whoami-light.svg">
+    <img alt="juan@github ~ $ whoami: Hi, I'm Juan. Economics + Data Science student at CUNEF Universidad (Madrid) · Founder of PayPeek · Creator of Brainplug. I work where economic reasoning meets data: understanding the question first, then building the analysis (or the tool) behind it myself. Plus live GitHub stats: repos, commits this year, top languages and current streak." src="assets/whoami-light.svg">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://paypeek.es">
-    <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/building-narrow-dark.svg">
-      <source media="(max-width: 600px)" srcset="assets/building-narrow-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/building-dark.svg">
-      <img alt="juan@github ~ $ cat building.txt: PayPeek (paypeek.es), an open, anonymous database of internships in Spain. It shows what interns actually get: pay, job offers afterwards, real work vs. filler, and what they learn." src="assets/building-light.svg">
-    </picture>
-  </a>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/building-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/building-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/building-dark.svg">
+    <img alt="juan@github ~ $ cat building.txt: PayPeek (paypeek.es), an open, anonymous database of internships in Spain: pay, job offers afterwards, real work vs. filler and what interns learn. Brainplug (brainplug.app), an open-source second brain: it turns your chats, notes and files into a 3D map you can explore and a memory your AI assistants can use. Windows, Mac and Linux." src="assets/building-light.svg">
+  </picture>
 </p>
 
 <p align="center">
@@ -38,7 +36,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/projects-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-    <img alt="juan@github ~ $ ls ~/projects: Veredicto (LaLiga forecasts sealed before kick-off, with a backtest on 12,457 matches; Python) · Brainplug (Open-source memory for AI assistants; Python, JavaScript) · Hospital Operations Analysis (2,700 simulated stays: length of stay, cost, payer margin; R) · Microeconomics Question Bank (Exam-practice web app for a class of 64 students; Supabase, PostgreSQL) · Boeing (BA) Return Analysis (Monthly returns 2000–2026: fat tails, S&amp;P 500 correlation; R, Excel) · Is It Worth What They Score? (Do NBA teams pay proportionally for points? 16 seasons; Tableau) · Ballon d'Or 2026 Model (Weighted index of the 30 nominees; its top pick won; R)" src="assets/projects-light.svg">
+    <img alt="juan@github ~ $ ls ~/projects: Veredicto (LaLiga forecasts sealed before kick-off, with a backtest on 12,457 matches; Python) · Brainplug (Open-source second brain for you and your AI assistants; Python, JavaScript) · Hospital Operations Analysis (2,700 simulated stays: length of stay, cost, payer margin; R) · Microeconomics Question Bank (Exam-practice web app for a class of 64 students; Supabase, PostgreSQL) · Boeing (BA) Return Analysis (Monthly returns 2000–2026: fat tails, S&amp;P 500 correlation; R, Excel) · Is It Worth What They Score? (Do NBA teams pay proportionally for points? 16 seasons; Tableau) · Ballon d'Or 2026 Model (Weighted index of the 30 nominees; its top pick won; R) · 3D-Printed Prosthetic Hand (e-NABLE Raptor Reloaded: first test prototype assembled; 3D printing)" src="assets/projects-light.svg">
   </picture>
 </p>
 
@@ -47,7 +45,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/stack-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <img alt="juan@github ~ $ cat stack.txt: Python, R, SQL, Tableau, Excel, Supabase" src="assets/stack-light.svg">
+    <img alt="juan@github ~ $ cat stack.txt: Python, R, SQL, JavaScript, Tableau, Excel, Supabase" src="assets/stack-light.svg">
   </picture>
 </p>
 
@@ -65,7 +63,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contact-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/contact-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
-    <img alt="juan@github ~ $ cat contact.txt: linkedin.com/in/juan-rodriguez-cunef · paypeek.es · juanmaria.rodriguezestrada@gmail.com. Open to summer 2027 internships in economics, markets and data." src="assets/contact-light.svg">
+    <img alt="juan@github ~ $ cat contact.txt: linkedin.com/in/juan-rodriguez-cunef · paypeek.es · brainplug.app · juanmaria.rodriguezestrada@gmail.com. Open to summer 2027 internships in economics, markets and data." src="assets/contact-light.svg">
   </picture>
 </p>
 
